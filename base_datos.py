@@ -61,6 +61,15 @@ def conectar():
         return PGConn(conn)
 
     # Fallback: SQLite
+    # Ensure parent directory exists so SQLite can create the DB file
+    db_dir = os.path.dirname(DB)
+    if db_dir:
+        try:
+            os.makedirs(db_dir, exist_ok=True)
+        except Exception:
+            # If directory cannot be created, let sqlite raise a clearer error
+            pass
+
     return sqlite3.connect(DB)
 
 
