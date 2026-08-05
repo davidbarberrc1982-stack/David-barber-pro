@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <div class="text-center">
+    <h1 class="display-4">Bienvenido a David Barber Pro</h1>
+    <p class="lead">Reserva tu cita o revisa nuestros servicios.</p>
+    <div class="d-flex justify-content-center gap-2 mt-4">
+      <a class="btn btn-primary" href="/book">Reservar cita</a>
+      <a class="btn btn-outline-light" href="/appointments">Ver citas</a>
+      <a class="btn btn-outline-light" href="/register">Registrarse</a>
+    </div>
+    <hr class="my-4"/>
+    <p>Accede al panel de administración desde <a href="/login">Admin</a> si eres administrador.</p>
+  </div>
+{% endblock %}

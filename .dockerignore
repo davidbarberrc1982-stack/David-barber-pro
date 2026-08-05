@@ -1,0 +1,13 @@
+venv
+env
+.venv
+__pycache__
+.pytest_cache
+.git
+.hg
+.DS_Store
+*.pyc
+database/
+backups/
+*.sqlite3
+.env
